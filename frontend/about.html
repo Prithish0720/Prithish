@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Us</title>
+
+<style>
+body{
+    background:linear-gradient(to right,#8ec5fc,#e0c3fc);
+    font-family:Arial;
+    background-image:url("background.jpg.jpeg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.about-box{
+    width:70%;
+    margin:auto;
+    margin-top:50px;
+    background:#8ec5fc;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0px 0px 15px gray;
+    text-align:center;
+}
+
+img{
+    border-radius:50%;
+}
+
+a{
+    text-decoration:none;
+    background:blueviolet;
+    color:white;
+    padding:10px 20px;
+    border-radius:10px;
+}
+
+a:hover{
+    background:purple;
+}
+.about-box{
+    width:70%;
+    margin:auto;
+    margin-top:50px;
+    background:rgb(106, 108, 207);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0px 0px 15px gray;
+    text-align:center;
+
+    animation: slideDown 1.2s;
+}
+
+@keyframes slideDown{
+    0%{
+        opacity:0;
+        transform:translateY(-300px);
+    }
+
+    100%{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+    h1{
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 5px blue;
+    }
+
+    to{
+        text-shadow:0 0 20px purple;
+    }
+}
+img{
+    border-radius:50%;
+    transition:0.5s;
+}
+
+img:hover{
+    transform:rotate(360deg) scale(1.1);
+}
+p{
+    animation: fadeIn 3s;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+}
+a{
+    text-decoration:none;
+    background:blueviolet;
+    color:white;
+    padding:10px 20px;
+    border-radius:10px;
+    transition:0.5s;
+}
+
+a:hover{
+    background:purple;
+    transform:scale(1.0);
+}
+.section{
+    margin-top:40px;
+    padding:20px;
+    background:#564c8a;
+    border-radius:15px;
+
+    animation-timeline:view();
+    animation-range:entry 0% cover 40%;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(100px);
+    }
+    to{
+        opacity:1;
+        transform:translateY();
+    }
+}
+.section:hover{
+    transform:scale(1.02);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="about-box">
+
+<h1>About Myntra</h1>
+
+<img src="myntra.jpg.jpeg" width="150" height="150">
+
+<p>
+Myntra is one of India's leading online fashion and lifestyle shopping platforms.
+It offers a wide range of products including clothing, footwear, watches,
+accessories, beauty products and much more.
+</p>
+
+<p>
+Our mission is to provide customers with high-quality products,
+affordable prices and an excellent shopping experience.
+</p>
+
+<p>
+We focus on customer satisfaction, fast delivery and trusted brands.
+Thousands of customers choose our platform every day for their fashion needs.
+</p>
+
+<a href="nav.html">Back to Home</a>
+
+</div>
+<div class="section">
+    <h2>Our Mission</h2>
+    <p>
+        Our mission is to provide high quality fashion products
+        at affordable prices for everyone.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Our Vision</h2>
+    <p>
+        To become the most trusted online shopping platform
+        in India and worldwide.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Why Choose Us?</h2>
+    <p>
+        Fast Delivery, Secure Payment, Best Quality Products,
+        and Excellent Customer Support.
+    </p>
+</div>
+
+</body>
+</html>

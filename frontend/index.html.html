@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <style>
+    body{
+        background-color: rgba(10, 98, 139, 0.705);
+        animation:zoomIn 1.2s ease;
+        background-image:url("background.jpg.jpeg");
+        background-size:cover;
+        background-repeat:no-repeat;
+        background-position:center;
+        background-attachment:fixed;
+    }
+    nav{
+        background-color:rgb(153, 17, 119);
+        border:3px solid black;
+        padding:5px;
+    }
+    h1,ul,li{
+        display:inline;
+    }
+    ul{
+        margin-left:60%;
+    }
+    li:hover{
+        color:green;
+    }
+    li{
+        cursor:pointer;
+        margin-right:10px;
+    }
+    .box:hover{
+        background-color:skyblue;
+        cursor:pointer;
+    } 
+    td:hover{
+        background-color:skyblue;
+        cursor:pointer;
+    }  
+    a{
+        text-decoration:none;
+        color:black;
+    }
+    a:hover{
+        color:green;
+    }
+    #text{
+        background-color: cornsilk;
+    }
+    button{
+        background-color:burlywood;
+    }
+    table{
+        background-color: chocolate;
+    }
+    script{
+        background-color: darkkhaki;
+    }
+    tr{
+        background-color: hotpink;
+    }
+    img{
+    transition:0.5s;
+}
+
+img:hover{
+    transform:scale(1.1);
+}
+li{
+    cursor:pointer;
+    margin-right:10px;
+    transition:0.3s;
+}
+
+li:hover{
+    color:green;
+    font-size:20px;
+}
+button{
+    transition:0.4s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+.section{
+    margin:80px auto;
+    width:80%;
+    padding:30px;
+    background-color:lightcoral;
+    border-radius:20px;
+    box-shadow:0 0 10px gray;
+
+    animation:fadeUp linear;
+    animation-timeline:view();
+    animation-range:entry 0% cover 40%;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(100px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.section:hover{
+    transform:scale(1.05);
+    transition:0.5s;
+}
+footer{
+    margin-top:100px;
+    background:black;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+#productPrice{
+    background-color:blueviolet;
+    padding:10px;
+    border-radius:10px;
+    display:inline-block
+}
+#productName{
+    background-color: blueviolet;
+    padding:10px;
+    border-radius:10px;
+    display:inline
+}
+body{
+    transition:1s;
+    border-radius:15px;
+}
+#productBox{
+    border:2px solid black;
+    padding:20px;
+    margin:20px;
+    border-radius:15px;
+    
+    animation: zoomIn 1.2s ease;
+}
+
+@keyframes zoomIn{
+    from{
+        opacity:0;
+        transform:scale(0.5);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+</style>
+</head>
+<body>
+<nav>
+    <div class="logo">
+        <img src="myntra.jpg.jpeg" width="80" height="80"><br>
+        Myntra
+    </div>
+     <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="contact.html">contact</a></li>
+    </ul>
+</nav><br><br>
+<div align="center">
+    <input type="text" placeholder="search here" size="100">
+    <button>Search</button>
+</div>
+<h2 align="center">Products</h2>
+<table border="1" align="center" cellpadding="20">
+    <tr>
+        <td class="box">
+            <img src="shirt.jpg.jpeg" width="150" height="150" onclick="showProduct('Shirt','Price:₹1299')">
+        </td>
+        <td class="box">
+            <img src="shoes.jpg.jpeg" width="150" height="150" onclick="showProduct('Shoes','Price:₹1999')">
+        </td>
+        <td class="box">
+            <img src="watch.jpg.jpeg" width="150" height="150" onclick="showProduct('Watch','Price:₹2999')">
+        </td>
+    </tr>
+    <tr align="center">
+        <td>Shirt</td>
+        <td>Shoes</td>
+        <td>Watch</td>
+    </tr>
+</table>
+<div id="productBox" style="display:none; border:2px solid black; padding:20px; margin:20px">
+    <h2 id="productName"></h2><br>
+    <p id="productPrice"></p>
+</div>
+<div class="section">
+    <h2>Latest Products</h2>
+    <p>Explore our newest collection.</p>
+</div>
+
+<div class="section">
+    <h2>Special Offers</h2>
+    <p>Up to 70% discount on selected items.</p>
+</div>
+
+<div class="section">
+    <h2>Customer Reviews</h2>
+    <p>Thousands of happy customers.</p>
+</div>
+
+<div class="section">
+    <h2>Top Brands</h2>
+    <p>Nike, Puma, Adidas and more.</p>
+</div>
+<footer>
+    <h2>Thank You For Visiting</h2>
+    <p>© 2026 Myntra Clone Website</p>
+</footer>
+<script>
+    function showProduct(name,price)
+{
+    document.getElementById("productBox").style.display="block";
+    document.getElementById("productName").innerHTML=name;
+    document.getElementById("productPrice").innerHTML=price;
+
+    if(name=="Shirt")
+    {
+        document.body.style.backgroundColor="lightblue";
+    }
+    else if(name=="Shoes")
+    {
+        document.body.style.backgroundColor="lightgreen";
+    }
+    else if(name=="Watch")
+    {
+        document.body.style.backgroundColor="lightpink";
+    }
+}
+</script>
+    </body>
+</html>

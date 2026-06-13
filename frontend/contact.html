@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Us</title>
+
+<style>
+body{
+    background:linear-gradient(to right,#43cea2,#185a9d);
+    font-family:Arial;
+    background-image:url("background.jpg.jpeg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.contact-box{
+    width:60%;
+    margin:auto;
+    margin-top:40px;
+    background:rgb(128, 54, 121);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0px 0px 15px black;
+}
+
+input,textarea{
+    width:90%;
+    padding:10px;
+    margin:10px;
+}
+
+button{
+    background:green;
+    color:rgb(133, 58, 129);
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkgreen;
+}
+
+a{
+    text-decoration:none;
+    color:rgb(150, 56, 134);
+    background:rgb(40, 167, 68);
+    padding:10px 20px;
+    border-radius:10px;
+}
+.contact-box{
+    width:60%;
+    margin:auto;
+    margin-top:40px;
+    background:rgb(146, 100, 144);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0px 0px 15px black;
+
+    animation: zoomIn 1.2s ease;
+}
+
+@keyframes zoomIn{
+    0%{
+        opacity:0;
+        transform:scale(0.5);
+    }
+
+    100%{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+h1{
+    animation: contactGlow 2s infinite alternate;
+}
+
+@keyframes contactGlow{
+    from{
+        text-shadow:0 0 5px green;
+    }
+
+    to{
+        text-shadow:0 0 20px lime;
+    }
+}
+input,textarea{
+    width:90%;
+    padding:10px;
+    margin:10px;
+    transition:0.4s;
+}
+
+input:focus,
+textarea:focus{
+    transform:scale(1.05);
+    border:2px solid green;
+}
+button{
+    background:green;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.5s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+button:active{
+    transform:scale(0.9);
+}
+p{
+    animation: fadeIn 2s;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+a{
+    text-decoration:none;
+    background:rgb(104, 8, 21);
+    color:linen;
+    padding:10px 20px;
+    border-radius:10px;
+    transition:0.5s;
+}
+
+a:hover{
+    background:darkred;
+    transform:scale(1.1);
+}
+.section{
+    margin-top:30px;
+    padding:20px;
+    background:rgb(172, 88, 197);
+    border-radius:15px;
+    transition:0.5s;
+}
+
+.section:hover{
+    transform:scale(1.03);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="contact-box">
+
+<h1 align="center">Contact Us</h1>
+
+<p><b>Address:</b> Chennai, Tamil Nadu, India</p>
+<p><b>Email:</b> prithish@gmail.com</p>
+<p><b>Phone:</b> +91 9176977503</p>
+
+<hr>
+
+<h2>Send a Message</h2>
+
+<form>
+
+<input type="text" placeholder="Enter Your Name"  required>
+
+<input type="email" placeholder="Enter Your Email">
+
+<textarea rows="5" placeholder="Enter Your Message"></textarea>
+
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<br>
+
+<a href="nav.html">Back to Home</a>
+
+</div>
+<div class="section">
+    <h2>Office Address</h2>
+    <p>
+        123 Shopping Street,<br>
+        Chennai, Tamil Nadu,<br>
+        India.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Business Hours</h2>
+    <p>
+        Monday - Sunday<br>
+        9:00 AM - 11.00 PM
+    </p>
+</div>
+
+<div class="section">
+    <h2>Customer Support</h2>
+    <p>
+        Available 24/7 for customer assistance.
+    </p>
+</div>
+
+</body>
+</html>
